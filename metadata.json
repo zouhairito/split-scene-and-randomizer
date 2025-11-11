@@ -1,0 +1,5 @@
+{
+  "name": "Video Narrator Splicer",
+  "description": "An application to upload a video, simulate the detection of a narrator's audio from multiple speakers, split the video into scenes, and randomize the narrator's clips.",
+  "requestFramePermissions": []
+}
